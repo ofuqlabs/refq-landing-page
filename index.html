@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>رفق | رفيقك اليومي للقرآن والأذكار ومواقيت الصلاة</title>
+    <meta
+      name="description"
+      content="رفق رفيقك اليومي للقرآن الكريم، الأذكار، ومواقيت الصلاة في تجربة هادئة وميسّرة. حمّل التطبيق على أندرويد و iOS."
+    />
+    <meta name="theme-color" content="#fdfbf7" />
+    <meta property="og:title" content="رفق" />
+    <meta property="og:description" content="رفيقك اليومي للقرآن الكريم، الأذكار، ومواقيت الصلاة." />
+    <meta property="og:image" content="assets/images/icon-512.webp" />
+    <link rel="icon" type="image/webp" href="assets/images/icon-256.webp" />
+    <link rel="apple-touch-icon" href="assets/images/icon-256.webp" />
+    <link
+      rel="preload"
+      href="assets/fonts/noto-sans-arabic-arabic-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem('refq-theme');
+        } catch (error) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.classList.add('js');
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+
+  <body>
+    <div class="hero-image" aria-hidden="true"></div>
+
+    <header class="site-header container">
+      <a href="#" class="brand" aria-label="رفق">
+        <img src="assets/images/icon-256.webp" alt="" width="40" height="40" />
+        <span>رفق</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="تبديل المظهر">
+          <svg viewBox="0 0 24 24" class="icon icon-moon" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg viewBox="0 0 24 24" class="icon icon-sun" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+            />
+          </svg>
+        </button>
+        <a href="#download" class="btn btn-outline btn-sm">حمّل التطبيق</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy reveal">
+          <span class="pill">متاح على أندرويد و iOS</span>
+          <h1>رفيقك اليومي للقرآن الكريم والأذكار ومواقيت الصلاة</h1>
+          <p class="lead">
+            تجربة هادئة وميسّرة تساعدك على المداومة: مصحف يحفظ آخر صفحة قرأتها، وورد يومي من أذكار الصباح والمساء،
+            وتنبيهات دقيقة لأوقات الصلاة بصوت مؤذنك المفضل.
+          </p>
+
+          <div class="store-buttons" data-store-buttons>
+            <a class="store-btn" data-store="ios" href="#" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.910 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
+                />
+              </svg>
+              <span class="store-btn-text">
+                <small data-store-caption>حمّله من</small>
+                <strong lang="en" dir="ltr">App Store</strong>
+              </span>
+            </a>
+            <a class="store-btn" data-store="android" href="#" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"
+                />
+              </svg>
+              <span class="store-btn-text">
+                <small data-store-caption>احصل عليه من</small>
+                <strong lang="en" dir="ltr">Google Play</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-phones reveal">
+          <div class="phone phone-side phone-side-start">
+            <img class="shot shot-light" src="assets/screens/light-mushaf.webp" alt="" width="390" height="844" />
+            <img class="shot shot-dark" src="assets/screens/dark-mushaf.webp" alt="" width="390" height="844" />
+          </div>
+          <div class="phone phone-side phone-side-end">
+            <img class="shot shot-light" src="assets/screens/light-wird.webp" alt="" width="390" height="844" />
+            <img class="shot shot-dark" src="assets/screens/dark-wird.webp" alt="" width="390" height="844" />
+          </div>
+          <div class="phone phone-front">
+            <img
+              class="shot shot-light"
+              src="assets/screens/light-home.webp"
+              alt="الشاشة الرئيسية في رفق: مواقيت الصلاة والورد اليومي"
+              width="390"
+              height="844"
+            />
+            <img
+              class="shot shot-dark"
+              src="assets/screens/dark-home.webp"
+              alt="الشاشة الرئيسية في رفق: مواقيت الصلاة والورد اليومي"
+              width="390"
+              height="844"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="home" class="showcase" aria-labelledby="home-title">
+        <div class="showcase-inner container">
+          <div class="showcase-copy reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-icon">
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                  <path
+                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                  />
+                </svg>
+              </span>
+              الرئيسية
+            </span>
+            <h2 id="home-title">يومك كله في نظرة واحدة</h2>
+            <p>
+              تفتح التطبيق فتجد الصلاة القادمة والوقت المتبقي لها، وأورادك اليومية وما أنجزته منها، وحديثاً جديداً كل
+              يوم.
+            </p>
+            <ul class="checklist">
+              <li>مواقيت الصلاة لمدينتك مع عدّ تنازلي والتاريخ الهجري</li>
+              <li>متابعة إنجاز كل ورد: لم تبدأ، قيد القراءة، أو اكتمل</li>
+              <li>تنبيهات الأذان بصوت مؤذنك المفضل وتذكير بأذكار الصباح والمساء</li>
+            </ul>
+          </div>
+          <div class="showcase-media reveal">
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-home.webp"
+                alt="مواقيت الصلاة والعد التنازلي والورد اليومي"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-home.webp"
+                alt="مواقيت الصلاة والعد التنازلي والورد اليومي"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-home-bottom.webp"
+                alt="بطاقة حديث اليوم أسفل الورد اليومي"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-home-bottom.webp"
+                alt="بطاقة حديث اليوم أسفل الورد اليومي"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="quran" class="showcase showcase-band showcase-reverse" aria-labelledby="quran-title">
+        <div class="showcase-inner container">
+          <div class="showcase-copy reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-icon">
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+                </svg>
+              </span>
+              المصحف
+            </span>
+            <h2 id="quran-title">مصحف واضح يرافقك أينما كنت</h2>
+            <p>صفحات مصحف المدينة كما اعتدت عليها، ملوّنة بأحكام التجويد، مع تنقل سريع يعيدك إلى حيث توقفت.</p>
+            <ul class="checklist">
+              <li>خط واضح ملوّن بأحكام التجويد</li>
+              <li>تصفّح بالسورة أو الجزء أو الصفحة أو الربع، مع البحث</li>
+              <li>يحفظ آخر صفحة قرأتها مع العلامات المرجعية</li>
+            </ul>
+          </div>
+          <div class="showcase-media reveal">
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-quran.webp"
+                alt="فهرس المصحف بالسور والأجزاء والصفحات والأرباع"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-quran.webp"
+                alt="فهرس المصحف بالسور والأجزاء والصفحات والأرباع"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-mushaf.webp"
+                alt="صفحة بداية سورة يس ملوّنة بأحكام التجويد"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-mushaf.webp"
+                alt="صفحة بداية سورة يس ملوّنة بأحكام التجويد"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="azkar" class="showcase" aria-labelledby="azkar-title">
+        <div class="showcase-inner container">
+          <div class="showcase-copy reveal">
+            <span class="eyebrow">
+              <span class="eyebrow-icon">
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M15 12h-5M15 8h-5M19 17V5a2 2 0 0 0-2-2H4" />
+                  <path
+                    d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"
+                  />
+                </svg>
+              </span>
+              كل الأذكار
+            </span>
+            <h2 id="azkar-title">أذكارك بهدوء، ذكراً تلو الآخر</h2>
+            <p>كل ذكر في صفحته مع فضله ومصدره. المس الشاشة للعدّ واسحب للانتقال إلى الذكر التالي.</p>
+            <ul class="checklist">
+              <li>أذكار الاستيقاظ والصباح والمساء والنوم والصلاة</li>
+              <li>عدّاد للتكرار ومؤشر يوضح موضعك في الورد</li>
+              <li>أضف الأذكار إلى وردك أو أنشئ ورداً خاصاً بك</li>
+            </ul>
+          </div>
+          <div class="showcase-media reveal">
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-wird.webp"
+                alt="قراءة أذكار الصباح مع عدّاد التكرار ومؤشر التقدم"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-wird.webp"
+                alt="قراءة أذكار الصباح مع عدّاد التكرار ومؤشر التقدم"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+            <div class="phone">
+              <img
+                class="shot shot-light"
+                src="assets/screens/light-all-wirds.webp"
+                alt="قائمة جميع الأذكار مع إضافتها إلى الورد وإنشاء ورد جديد"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+              <img
+                class="shot shot-dark"
+                src="assets/screens/dark-all-wirds.webp"
+                alt="قائمة جميع الأذكار مع إضافتها إلى الورد وإنشاء ورد جديد"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="themes container" aria-labelledby="themes-title">
+        <div class="themes-copy reveal">
+          <h2 id="themes-title" class="section-title">فاتح أو داكن، كما تحب</h2>
+          <p>اختر المظهر الفاتح أو الداكن، أو دع التطبيق يتبع إعدادات جهازك تلقائياً.</p>
+        </div>
+        <div class="themes-media reveal">
+          <figure>
+            <div class="phone">
+              <img
+                src="assets/screens/light-home.webp"
+                alt="الشاشة الرئيسية بالمظهر الفاتح"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>فاتح</figcaption>
+          </figure>
+          <figure>
+            <div class="phone">
+              <img
+                src="assets/screens/dark-home.webp"
+                alt="الشاشة الرئيسية بالمظهر الداكن"
+                width="390"
+                height="844"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>داكن</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container">
+        <figure class="verse-card reveal">
+          <svg viewBox="0 0 24 24" class="icon icon-quote" aria-hidden="true">
+            <path
+              d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2zM5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+            />
+          </svg>
+          <blockquote>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</blockquote>
+          <figcaption>— سورة الرعد، الآية ٢٨</figcaption>
+        </figure>
+      </section>
+
+      <section id="download" class="cta container reveal">
+        <div class="logo-rings">
+          <img src="assets/images/icon-256.webp" alt="شعار رفق" width="96" height="96" loading="lazy" />
+        </div>
+        <h2>ابدأ وردك اليوم</h2>
+        <p>حمّل رفق واجعل ذكر الله رفيقك في كل وقت.</p>
+        <div class="store-buttons" data-store-buttons></div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <span>© <span data-year></span> رفق</span>
+      <a href="mailto:refq.muslim@gmail.com">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+        تواصل معنا
+      </a>
+    </footer>
+  </body>
+</html>
